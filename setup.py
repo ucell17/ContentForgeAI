@@ -1,0 +1,1 @@
+from setuptools import setup, find_packages\nsetup(name="contentforgeai", version="1.0.0", packages=find_packages(), install_requires=["aiohttp","requests","pandas","numpy"], python_requires=">=3.10")\n

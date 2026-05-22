@@ -1,0 +1,1 @@
+# ContentForgeAI\n\nMulti-Agent Content Research & Generation Pipeline — 7 agents for research, writing, SEO, visuals, fact-checking, publishing, and analytics.\n\n## Token Consumption\n~15M tokens/day\n\nBuilt with: Hermes Agent, MiMo + Claude series\n

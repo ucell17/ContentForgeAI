@@ -1,0 +1,1 @@
+aiohttp>=3.9.0\nrequests>=2.31.0\npython-dotenv>=1.0.0\npandas>=2.1.0\nnumpy>=1.26.0\npytest>=7.4.0\npytest-asyncio>=0.23.0\n
